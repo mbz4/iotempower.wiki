@@ -30,7 +30,7 @@ IoTempower
 
 .. figure:: https://github.com/iotempire/iotempower/blob/master/doc/images/system-architecture.png
    :width: 50%
-   :figwidth: 100%
+   :figwidth: 50%
    :align: center
    :alt: IoTempower System Architecture
 
