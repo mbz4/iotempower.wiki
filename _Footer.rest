@@ -1,0 +1,5 @@
+If you are interested in contributing, please check out our `Contribution Guidelines <https://github.com/iotempire/iotempower/blob/master/.github/CONTRIBUTING.md>`_. 
+
+Your contributions help IoTempower grow and improve, and we welcome contributions from all skill levels.
+
+The main development takes place here: `IoTempower GitHub <https://github.com/iotempire/iotempower>`_
